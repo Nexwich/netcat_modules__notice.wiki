@@ -2,9 +2,7 @@
 
 ## Описание ##
 ```
-#!php
-
-<? set_properties ( array $values ) ?>
+set_properties ( array $values )
 ```
 Метод добавляет/изменяет псевдомеременные
 
@@ -16,9 +14,7 @@
 ## Примеры ##
 **Пример #1 Пример использования метода set_properties()**
 
-```
-#!php
-
+```php
 <?
 $notice = notice::get_object();
 

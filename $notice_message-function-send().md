@@ -2,15 +2,13 @@
 
 ## Описание ##
 ```
-#!php
-
-<? send ( array $arguments[, notice $notice] ) ?>
+send ( array $arguments[, notice $notice] )
 ```
 Метод отправляет уведомления
 
 ## Список параметров ##
 **arguments**  
-id сущьностей для получения переменных  
+id сущностей для получения переменных  
 *catalogue_id, subdivision_id, catalogue_id, class_id, sub_class_id, message_id, user_id*
 
 **notice**  
@@ -19,12 +17,10 @@ id сущьностей для получения переменных
 ## Примеры ##
 **Пример #1 Пример использования метода send()**
 
-```
-#!php
-
+```php
 <?
-$notice_rule = new notice_rule();
-$notice_rule->load(1);
+$notice_message = new notice_message();
+$notice_message->load(1);
 
 $arguments = array(
   'catalogue_id' => $catalogue,
@@ -34,6 +30,6 @@ $arguments = array(
   'message_id' => $message,
   'user_id' => $AUTH_USER_ID
 );
-$notice_rule->send($arguments);
+$notice_message->send($arguments);
 ?>
 ```
