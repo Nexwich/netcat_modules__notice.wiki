@@ -1,7 +1,7 @@
 (notice 3.0)
 
 ## Описание ##
-```php
+```
 array get_properties ( $values = null )
 ```
 Метод может получить массив из ключей, значений и ключ => значение, где ключ название псевдопеременной
@@ -24,6 +24,7 @@ array get_properties ( $values = null )
 Для составления ответа в «действиях после добавления/изменения» необходимо отобразить сообщение с подменой
 
 ```php
+<?
 $search = $notice->get_properties(true);
 $replace = $notice->get_properties();
 $message_after_add = "Спасибо {message.Name} что решили участвовать в нашем мероприятии";
@@ -31,4 +32,5 @@ $message_after_add = "Спасибо {message.Name} что решили учас
 $message_after_add = str_replace($search, $replace, $message_after_add);
 
 echo $message_after_add;
+?>
 ```
