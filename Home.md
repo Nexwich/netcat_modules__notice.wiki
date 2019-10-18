@@ -24,21 +24,5 @@
 
 ## Установка ##
 
-1. Загрузите архив с модулем к себе на компьютер и через инструмент "Установка модуля" укажите данный архив.
+1. Загрузите [архив](../../blob/master/archive/octocorp_notice_3.0_5.tgz) с модулем к себе на компьютер и через инструмент "Установка модуля" укажите данный архив.
 2. Нажмите "Закачать". Далее кнопку "завершить установку". Теперь все готово к работе.
-
-## Разделы ##
-
-[Правило](https://bitbucket.org/octocorp/notice/wiki/Правило)  
-[Сообщение](https://bitbucket.org/octocorp/notice/wiki/Сообщение)  
-[Для разработчиков](https://bitbucket.org/octocorp/notice/wiki/Для%20разработчиков)  
-[Удаление модуля](https://bitbucket.org/octocorp/notice/wiki/Удаление%20модуля)
-
-## Методы и классы ##
-
-[$notice_rule->send()](https://bitbucket.org/octocorp/notice/wiki/$notice_rule-%3Esend()) - отправить правило  
-[$notice_message->send()](https://bitbucket.org/octocorp/notice/wiki/$notice_message-%3Esend()) - отправить сообщение  
-[$notice->set_property()](https://bitbucket.org/octocorp/notice/wiki/$notice-%3Eset_property()) - добавить/изменить псевдопеременную  
-[$notice->set_properties()](https://bitbucket.org/octocorp/notice/wiki/$notice-%3Eset_properties()) - добавить/изменить псевдопеременные  
-[$notice->get_property()](https://bitbucket.org/octocorp/notice/wiki/$notice-%3Eget_property()) - получить занчение псевдопеременной  
-[$notice->get_properties()](https://bitbucket.org/octocorp/notice/wiki/$notice-%3Eget_properties()) - получить псевдопеременные и их значения
