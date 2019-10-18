@@ -2,9 +2,7 @@
 
 ## Описание ##
 ```
-#!php
-
-<? string get_property ( string $property ) ?>
+string get_property ( string $property )
 ```
 Метод получает значение псевдопеременной `$property`
 
@@ -21,11 +19,9 @@
 
 Для составления ответа в «действиях после добавления/изменения» необходимо отобразить сообщение c подменой
 
-```
-#!php
-
+```php
 <?
-$search = "{message.Name}"
+$search = "{message.Name}";
 $replace = $notice->get_property($search);
 $message_after_add = "Спасибо {message.Name} что решили участвовать в нашем мероприятии";
 
