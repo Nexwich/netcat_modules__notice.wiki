@@ -2,9 +2,7 @@
 
 ## Описание ##
 ```
-#!php
-
-<? send ( array $arguments[, notice $notice] ) ?>
+send ( array $arguments[, notice $notice] )
 ```
 Метод отправляет уведомления
 
@@ -19,9 +17,7 @@ id сущностей для получения переменных
 ## Примеры ##
 **Пример #1 Пример использования метода send()**
 
-```
-#!php
-
+```php
 <?
 $notice_message = new notice_message();
 $notice_message->load(1);
